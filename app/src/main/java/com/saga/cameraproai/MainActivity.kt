@@ -125,7 +125,7 @@ class MainActivity : AppCompatActivity() {
     private fun createHeader() {
         val row = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL; setPadding(18.dp, 18.dp, 18.dp, 8.dp) }
         val icon = ImageView(this).apply {
-            setImageResource(R.drawable.camera_lens)
+            setImageResource(R.drawable.lumen_lens)
             scaleType = ImageView.ScaleType.CENTER_CROP
             background = shape(Color.WHITE, 16f)
             clipToOutline = true
